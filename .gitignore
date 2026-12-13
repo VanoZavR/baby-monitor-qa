@@ -221,3 +221,33 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# IDE
+.idea/
+.vscode/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+secrets.txt
+secrets.json
+
+# Private test data
+private/
+raw-logs/
+recordings/
+local-data/
+
+# Postman local environments
+*.postman_environment.json
+
+# Generated test reports
+allure-results/
+allure-report/
+htmlcov/
+.pytest_cache/
+
+# Operating system
+Thumbs.db
+.DS_Store
