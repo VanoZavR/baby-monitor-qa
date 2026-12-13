@@ -70,8 +70,13 @@ flowchart LR
 |---|---|
 | [Требования к продукту (Requirements)](docs/requirements.md) | Черновик / v1.1 |
 | [План тестирования (Test Plan)](test-plan/test-plan.md) | Черновик / v1.0 |
-| Тестовое окружение (Test Environment) | Запланировано |
-| Чек-листы (Checklists) | Запланировано |
+| [Тестовое окружение (Test Environment)](docs/test-environment.md) | Черновик / v1.0 |
+| [Smoke Checklist](checklists/smoke-checklist.md) | Подготовлен / v1.0 |
+| API Checklist | Запланировано |
+| Mobile Checklist | Запланировано |
+| Video Checklist | Запланировано |
+| Audio Checklist | Запланировано |
+| Network Checklist | Запланировано |
 | Тест-кейсы (Test Cases) | Запланировано |
 | [BM-001 — Потеря аудиопакетов](bug-reports/BM-001-audio-packet-loss.md) | Открыт / Требуется Retest |
 | Коллекция Postman | Запланировано |
@@ -79,6 +84,7 @@ flowchart LR
 | Отчёты о тестировании (Test Reports) | Запланировано |
 | Регрессионный чек-лист | Запланировано |
 | Автоматизированные API-тесты | Запланировано |
+
 
 ## Критерии приёмки MVP (Acceptance Criteria)
 
