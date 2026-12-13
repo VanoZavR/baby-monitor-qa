@@ -1,7 +1,4 @@
-# baby-monitor-qa
-QA portfolio for an IoT monitoring system: test cases, bug reports, API testing and test results.
-
-# Baby Monitor — QA Portfolio
+# Baby Monitor — QA-портфолио
 
 ![QA](https://img.shields.io/badge/QA-Manual_Testing-2E7D32)
 ![Postman](https://img.shields.io/badge/API-Postman-FF6C37?logo=postman&logoColor=white)
@@ -9,115 +6,206 @@ QA portfolio for an IoT monitoring system: test cases, bug reports, API testing 
 ![IoT](https://img.shields.io/badge/IoT-ESP32-blue)
 ![Status](https://img.shields.io/badge/Status-In_Progress-orange)
 
-## About
+## О проекте
 
-This repository documents quality assurance activities
-for a personal IoT baby monitoring system.
+Данный репозиторий содержит тестовую документацию
+и результаты тестирования собственного
+программно-аппаратного IoT-проекта Baby Monitor.
 
-The project combines an ESP32-S3 device, a FastAPI
-backend and a React Native mobile application.
+Baby Monitor — система удалённого видеонаблюдения
+с передачей видео и аудио через интернет.
 
-The purpose of this portfolio is to demonstrate
-practical software testing skills using a real
-client-server system.
+Проект объединяет устройство на базе ESP32-S3,
+серверную часть FastAPI и мобильное приложение
+на React Native.
 
-## System Architecture
+Цель портфолио — продемонстрировать практические
+навыки тестирования программного обеспечения
+на примере реальной клиент-серверной системы.
+
+## Архитектура системы
 
 ```mermaid
 flowchart LR
     A[ESP32-S3] --> B[FastAPI Backend]
-    B --> C[Mobile Application]
+    B --> C[Мобильное приложение]
     C --> B
     B --> A
     D[Postman] --> B
 ```
 
-## Testing Scope
+## Объём тестирования (Testing Scope)
 
-- Functional testing
-- API testing
-- Integration testing
-- Mobile testing on iOS
-- Exploratory testing
-- Positive and negative testing
-- Connection stability testing
-- Defect investigation
-- Retesting and regression checks
+- Функциональное тестирование.
+- Тестирование API.
+- Интеграционное тестирование.
+- Системное тестирование.
+- Тестирование мобильного приложения на iOS.
+- Исследовательское тестирование.
+- Позитивное и негативное тестирование.
+- Тестирование производительности.
+- Тестирование стабильности соединений.
+- Базовое тестирование безопасности.
+- Анализ и локализация дефектов.
+- Повторное тестирование (Retesting).
+- Регрессионное тестирование (Regression Testing).
 
-## Tools & Technologies
+## Инструменты и технологии
 
-| Area | Tools |
+| Направление | Инструменты и технологии |
 |---|---|
-| API Testing | Postman, Swagger |
-| Backend | Python, FastAPI |
-| Mobile | React Native, Expo, iOS |
-| Embedded | ESP32-S3, Arduino IDE |
-| Protocols | HTTP, HTTPS, WebSocket |
-| Log Analysis | Serial Monitor, Render, Expo |
-| Version Control | Git, GitHub |
+| Тестирование API | Postman, Swagger, OpenAPI |
+| Серверная часть | Python, FastAPI |
+| Мобильное приложение | React Native, TypeScript, Expo, iOS |
+| Аппаратная часть | ESP32-S3, OV5640, INMP441 |
+| Разработка прошивки | Arduino IDE |
+| Сетевые протоколы | HTTP, HTTPS, WebSocket |
+| Анализ логов | Serial Monitor, Render, Expo |
+| Система контроля версий | Git, GitHub |
+| Тестовая документация | Markdown |
 
+## Содержание портфолио
 
-## Portfolio Contents
-
-| Section | Status |
+| Документ | Статус |
 |---|---|
-| [Product Requirements](docs/requirements.md) | Draft |
-| Test Plan | Planned |
-| Test Checklists | Planned |
-| Test Cases | Planned |
-| [BM-001 — Audio Packet Loss](bug-reports/BM-001-audio-packet-loss.md) | Open / Needs retest |
-| Postman Collection | Planned |
-| Test Execution Reports | Planned |
-| Automated API Tests | Planned |
+| [Требования к продукту (Requirements)](docs/requirements.md) | Черновик / v1.1 |
+| [План тестирования (Test Plan)](test-plan/test-plan.md) | Черновик / v1.0 |
+| Тестовое окружение (Test Environment) | Запланировано |
+| Чек-листы (Checklists) | Запланировано |
+| Тест-кейсы (Test Cases) | Запланировано |
+| [BM-001 — Потеря аудиопакетов](bug-reports/BM-001-audio-packet-loss.md) | Открыт / Требуется Retest |
+| Коллекция Postman | Запланировано |
+| Матрица прослеживаемости требований | Запланировано |
+| Отчёты о тестировании (Test Reports) | Запланировано |
+| Регрессионный чек-лист | Запланировано |
+| Автоматизированные API-тесты | Запланировано |
 
-## Documentation Language
+## Критерии приёмки MVP (Acceptance Criteria)
 
-The project overview is written in English.
+| ID | Показатель | Целевое значение |
+|---|---|---|
+| AC-001 | Средняя частота видеокадров | Не менее 3 FPS |
+| AC-002 | Задержка передачи видео | Не более 2 секунд |
+| AC-003 | Задержка передачи аудио | Не более 1 секунды |
+| AC-004 | Потеря аудиопакетов | Не более 3% |
+| AC-005 | Восстановление соединения | Не более 5 секунд |
+| AC-006 | Непрерывная работа без зависаний и внеплановых перезагрузок | Не менее 8 часов |
 
-QA documentation is maintained in Russian,
-with English technical terminology where applicable.
+Указанные показатели являются предварительно
+согласованными критериями приёмки MVP.
 
+Их выполнение должно быть подтверждено
+в ходе систематического тестирования.
 
-## Historical Baseline Results
+## Результаты предыдущих проверок
 
-An earlier video-only baseline produced the
-following results during development:
+В ходе тестирования ранее зафиксированной
+стабильной версии видеопотока были получены
+следующие результаты:
 
-| Metric | Result |
+| Показатель | Результат |
 |---|---|
-| Successful uploads | 259 / 260 |
-| Upload success rate | 99.62% |
-| Average HTTP operation time | 384 ms |
-| Video frame rate | Approx. 2.6 FPS |
+| Количество попыток отправки кадров | 260 |
+| Успешно отправлено кадров | 259 |
+| Процент успешных отправок | 99,62% |
+| Среднее время HTTP-операции | 384 мс |
+| Частота передачи видеокадров | Около 2,6 FPS |
 
-These measurements describe an earlier baseline,
-not the current experimental implementation.
+Данные результаты относятся к более ранней
+стабильной версии передачи видео.
 
-## Project Status
+Они не являются подтверждением выполнения
+критериев приёмки текущей версии системы.
 
-Active development and testing.
+## Подход к тестированию
 
-Test documentation is being prepared from real
-development observations and test executions.
+Работа над проектом включает следующие этапы:
 
-## Privacy & Security
+1. Анализ требований.
+2. Определение критериев приёмки.
+3. Составление плана тестирования.
+4. Подготовка тестового окружения.
+5. Составление чек-листов и тест-кейсов.
+6. Выполнение тестирования.
+7. Регистрация обнаруженных дефектов.
+8. Повторное и регрессионное тестирование.
+9. Подготовка отчётов о тестировании.
+10. Постепенная автоматизация проверок.
 
-- No real Wi-Fi credentials
-- No production access tokens
-- No private video or audio recordings
-- No personal or confidential test data
-- Local or isolated test environments are preferred
+Дефекты регистрируются по мере обнаружения
+на любом этапе разработки и тестирования.
 
-## Related Projects
+## Язык документации
 
-- [Baby Monitor Backend](https://github.com/VanoZavR/ecs)
-- [QR Code Generator](https://github.com/VanoZavR/qr-generator)
+Документация проекта ведётся на русском языке
+с использованием общепринятой английской
+терминологии в области Quality Assurance.
 
-## Author
+Названия файлов, папок, идентификаторы тестов
+и сообщения коммитов оформляются на английском языке.
 
-Ivan Gauzer
+## Текущий статус проекта
 
-QA Engineer candidate with a professional
-engineering background.
+Проект находится в активной разработке
+и тестировании.
 
-[GitHub Profile](https://github.com/VanoZavR)
+Тестовая документация формируется на основании
+реальных проверок, обнаруженных дефектов,
+результатов измерений и анализа логов.
+
+Результаты предыдущих версий системы
+отделяются от результатов текущего тестирования.
+
+Автоматизация тестирования запланирована
+на последующих этапах развития проекта.
+
+## Конфиденциальность и безопасность
+
+При подготовке материалов портфолио
+соблюдаются следующие правила:
+
+- Не публикуются реальные пароли Wi-Fi.
+- Не публикуются действующие ключи авторизации.
+- Не публикуются личные аудио- и видеозаписи.
+- Не публикуются персональные данные.
+- Используются безопасные тестовые данные.
+- Предпочтение отдаётся локальному или
+  изолированному тестовому окружению.
+
+Все материалы проходят проверку перед
+публикацией в открытом доступе.
+
+## Связанные проекты
+
+### Baby Monitor Backend
+
+Серверная часть IoT-системы видеонаблюдения
+на Python и FastAPI.
+
+[Перейти к репозиторию](https://github.com/VanoZavR/ecs)
+
+### QR Code Generator
+
+Программа на Python для автоматизации
+массовой генерации QR-кодов на основе
+данных Excel с формированием PDF-документов.
+
+Демонстрационная версия проекта использует
+вымышленные данные.
+
+[Перейти к репозиторию](https://github.com/VanoZavR/qr-generator)
+
+## Об авторе
+
+Иван Гаузер.
+
+Инженер с высшим техническим образованием
+и более чем 9-летним профессиональным опытом
+диагностики, испытаний и эксплуатации
+сложных технических систем.
+
+Развиваюсь в направлении QA Engineering,
+ручного тестирования, тестирования API
+и автоматизации тестирования на Python.
+
+[Профиль GitHub](https://github.com/VanoZavR)
