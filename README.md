@@ -56,17 +56,27 @@ flowchart LR
 | Log Analysis | Serial Monitor, Render, Expo |
 | Version Control | Git, GitHub |
 
+
 ## Portfolio Contents
 
 | Section | Status |
 |---|---|
+| [Product Requirements](docs/requirements.md) | Draft |
 | Test Plan | Planned |
 | Test Checklists | Planned |
 | Test Cases | Planned |
-| Bug Reports | In progress |
+| [BM-001 — Audio Packet Loss](bug-reports/BM-001-audio-packet-loss.md) | Open / Needs retest |
 | Postman Collection | Planned |
 | Test Execution Reports | Planned |
 | Automated API Tests | Planned |
+
+## Documentation Language
+
+The project overview is written in English.
+
+QA documentation is maintained in Russian,
+with English technical terminology where applicable.
+
 
 ## Historical Baseline Results
 
